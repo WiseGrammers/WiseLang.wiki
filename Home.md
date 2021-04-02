@@ -46,4 +46,4 @@ If you don't wanna cd into the directory always, just make an alias.
     1. Go to your home directory. <br>
     2. Use your favourite text editor such as vim, emacs, nano, etc. <br>
     3. Write: 
-alias wiselang="python /path/to/wiselang/src"
+alias wiselang="python /path/to/wiselang/src" to .bashrc or whatever according to your shell
