@@ -12,7 +12,7 @@ WiseLang is a fun parody language of AUI and for AUI, hoping that everyone would
 
 Clone the Github Repo:
 
-    `git clone https://github.com/Sakon13/WiseLang.git`
+    git clone https://github.com/Sakon13/WiseLang.git
 
 Install dependencies:
 
@@ -26,17 +26,17 @@ Install dependencies:
 To run the interpreter cli in normal mode:
 
     1. First cd into the directory where WiseLang is stored.
-    2. `python src [file]`
+    2. python src [file]
 
 To run the interpreter in debug mode:
 
     1. First cd into the directory where WiseLang is stored.
-    2. `python src -d [file]`
+    2. python src -d [file]
 
 To run the interpreter in Interactive mode:
 
     1. First cd into the directory where WiseLang is stored.
-    2. `python src`
+    2. python src
 
 ---
 
@@ -45,4 +45,5 @@ If you don't wanna cd into the directory always, just make an alias.
 <h1>Linux:</h1> <br>
     1. Go to your home directory. <br>
     2. Use your favourite text editor such as vim, emacs, nano, etc. <br>
-    3. Write `alias wiselang="python /path/to/wiselang/src"`
+    3. Write: 
+alias wiselang="python /path/to/wiselang/src"
