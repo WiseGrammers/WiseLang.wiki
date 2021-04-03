@@ -1,6 +1,6 @@
 ## Welcome to the WiseLang wiki!
 
-![PepeWise](https://cdn.discordapp.com/attachments/694523461556764682/827805660020211722/wiselang_trans.png)
+![PepeWise](https://cdn.discordapp.com/attachments/694523461556764682/827807770794786866/wiselang.png)
 
 WiseLang is a fun parody language of AUI and for AUI, hoping that everyone would be successful like Chintu!
 
