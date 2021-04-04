@@ -56,12 +56,16 @@ hatt // break
 
 ***
 
-<h2>True, False</h2> <br>
+<h2>Comparison Operators</h2> <br>
 
 ```python
 WTF a = 10
 eww a == 10
 eww a != 10
+eww a < 10
+eww a > 10
+eww a <= 10
+eww a >= 10
 ```
 
 <br />
