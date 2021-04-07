@@ -8,19 +8,28 @@
 The first code in a programmer's life<br>
 
 ```python
-eww "Hello, World!"
+eww "Hello, World!";
 ```
 <br />
 
 
 ***
 
+<h2>Terminator</h2> <br>
+
+```
+All statements end with ";" i.e The Terminator
+```
+
+<br />
+
+***
 
 <h2>Declaring a Variable:</h2>
 
 ```python
-WTF a = 10
-WTF b = "variable"
+WTF a = 10;
+WTF b = "variable";
 ```
 <br />
 
@@ -28,15 +37,15 @@ WTF b = "variable"
 
 ***
 
-<h2>If/Else(beta)</h2> <br />
+<h2>If/Else</h2> <br />
 
 ```python
-WTF a = 10
+WTF a = 10;
 agar a == 10 {
-     eww "a is 10"
+     eww "a is 10";
 }
 nahi toh {
-     eww "a is not 10"
+     eww "a is not 10";
 }
 ```
 
@@ -48,26 +57,40 @@ nahi toh {
 
 ```javascript
 // Comments start with //
-chutiya // pass
-hatt // break
+chutiya; // pass
+hatt; // break
 ```
 
 <br />
 
 ***
-
+# Operators
 <h2>Comparison Operators</h2> <br>
 
-```python
-WTF a = 10
-eww a == 10
-eww a != 10
-eww a < 10
-eww a > 10
-eww a <= 10
-eww a >= 10
-```
+| Operator | Name                        | Example  |
+|----------|-----------------------------|----------|
+| ==       | Is Equal To                 | x == y;  |
+| !=       | Is not Equal To             | x != y;  |
+| >        | Is Greater than             | x > y;   |
+| >=       | Is Greater than or equal to | x >= y;  |
+| <        | Is Lesser than              | x < y;   |
+| <=       | Is Lesser than or equal to  | x <= y;  |
 
 <br />
+
+***
+
+<h2>Arithmetic Operators</h2> <br>
+
+| Operator | Name           | Example  |
+|----------|----------------|----------|
+| +        | Addition       | x + y;   |
+| -        | Subtraction    | x - y;   |
+| *        | Multiplication | x * y;   |
+| /        | Division       | x / y;   |
+| %        | Modulus        | x % y;   |
+
+<br />
+
 
 ***
