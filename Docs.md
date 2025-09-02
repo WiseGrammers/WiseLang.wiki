@@ -1,6 +1,5 @@
 # Documentation:
-## WiseLang v1.0.5 Chutiya
-<img src="https://camo.githubusercontent.com/3b71db46d3d3ad7db85c642945318877155caabea4b993539b018d0cd90cc6ad/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3639343532333436313535363736343638322f3832373831313135303438353532303431342f66696e616c776973652e706e67">
+## WiseLang v1.0.5
 
 ---
 
@@ -57,7 +56,7 @@ nahi toh {
 
 ```javascript
 // Comments start with //
-chutiya; // pass
+c***iya; // pass, ignore the censor :P
 hatt; // break
 ```
 
