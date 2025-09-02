@@ -1,8 +1,6 @@
 ## Welcome to the WiseLang wiki!
 
-![PepeWise](https://cdn.discordapp.com/attachments/694523461556764682/827811150485520414/finalwise.png)
-
-WiseLang is a fun parody language of AUI and for AUI, hoping that everyone would be successful like Chintu!
+WiseLang is a fun parody language, hoping that everyone would be successful like Chintu!
 
 ---
 
@@ -12,7 +10,7 @@ WiseLang is a fun parody language of AUI and for AUI, hoping that everyone would
 
 Clone the Github Repo:
 
-    git clone https://github.com/Sakon13/WiseLang.git
+    git clone https://github.com/WiseGrammers/WiseLang.git
 
 Install dependencies:
 
